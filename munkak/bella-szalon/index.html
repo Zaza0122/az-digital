@@ -64,7 +64,7 @@ main{max-width:var(--w);margin:0 auto;padding:8px 22px 150px}
 .f textarea{min-height:88px;resize:vertical}
 .f .hint{font-size:13px;color:var(--muted);margin-top:5px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--ink-2);cursor:pointer}
+.consent,.f .consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--ink-2);cursor:pointer;margin:0}
 .consent input{width:20px;height:20px;margin-top:1px;accent-color:var(--brand);flex:none}
 .err{color:var(--bad);font-size:14px;font-weight:600;min-height:20px}
 .err:empty{min-height:0}
@@ -169,8 +169,8 @@ footer a:hover{color:var(--ink)}
   .head{padding-top:22px}.logo{width:44px;height:44px;font-size:20px}.head h1{font-size:18px}
   .head .lnk{font-size:12px}.head .lnk b{font-size:14px}
   .bar{padding-top:26px}.two{grid-template-columns:1fr}
-  .days{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:6px;margin:0 -22px;padding:0 22px}
-  .day{min-width:54px;flex:none;scroll-snap-align:start}
+  .days{gap:4px}
+  .day{min-width:0;padding:9px 0 8px}.day b{font-size:18px}
   .svc{padding:16px 8px}
   .btn{padding:14px 20px}
 }
@@ -178,7 +178,7 @@ footer a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
-<div class="demo" id="demoBar">Bemutató mód – a foglalások csak ebben a böngészőben tárolódnak. <a href="admin.html">Admin felület →</a></div>
+<div class="demo" id="demoBar">Bemutatóprojekt, működő foglalórendszerrel. Próbáld ki, de valódi adatot ne adj meg – a próbafoglalások naponta törlődnek. <a href="/#munkak">Vissza a munkákhoz</a></div>
 
 <header class="head">
   <div class="logo" id="logo">B</div>
@@ -196,8 +196,8 @@ footer a:hover{color:var(--ink)}
 
 <footer><a href="#" id="manageLink">Foglalásom lemondása</a> · Foglalási rendszer: <a href="https://az-digital.hu" target="_blank" rel="noopener">A-Z Digital</a></footer>
 
-<script>window.AZF_REMOTE={api:'https://az-foglalo.weathered-poetry-baaf.workers.dev/api/bemutato',slug:'bemutato',admin:false,demoBar:'Bemutatóprojekt: kitalált vállalkozás, de működő foglalórendszer. Nyugodtan próbáld ki – az adatok naponta visszaállnak. <a href="/#munkak">Vissza a munkákhoz</a>'};</script>
-<script src="/munkak/bella-szalon/foglalo.js?v=2612161834"></script>
+<script>window.AZF_REMOTE={api:'https://az-foglalo.weathered-poetry-baaf.workers.dev/api/bemutato',slug:'bemutato',admin:false,demoBar:'Bemutatóprojekt, működő foglalórendszerrel. Próbáld ki, de valódi adatot ne adj meg – a próbafoglalások naponta törlődnek. <a href="/#munkak">Vissza a munkákhoz</a>'};</script>
+<script src="/munkak/bella-szalon/foglalo.js?v=2612162002"></script>
 <script>
 (function(){
   var U=AZF.util, cfg, bookings, view=document.getElementById('view');
@@ -205,10 +205,11 @@ footer a:hover{color:var(--ink)}
 
   var R=window.AZF_REMOTE, slug=R?R.slug:'';
   if(R){ var bar=document.getElementById('demoBar'); bar.style.display='none'; }
+  else document.getElementById('demoBar').innerHTML='Bemutató mód – a foglalások csak ebben a böngészőben tárolódnak. Kérjük, valódi adatot ne adjon meg. <a href="admin.html">Admin felület →</a>';
   function refresh(){ return AZF.store.listBookings().then(function(b){ bookings=b; }); }
   Promise.all([AZF.store.getConfig(), AZF.store.listBookings()]).then(function(r){
     cfg=r[0]; bookings=r[1];
-    if(R && cfg.demo){ var bar=document.getElementById('demoBar'); bar.innerHTML=R.demoBar||'Bemutató foglalóoldal – nyugodtan próbálja ki, az adatok minden éjjel visszaállnak. <a href="/'+slug+'/admin">Admin felület →</a>'; bar.style.display=''; }
+    if(R && cfg.demo){ var bar=document.getElementById('demoBar'); bar.innerHTML=R.demoBar||'Bemutató foglalóoldal – nyugodtan próbálja ki, de valódi személyes adatot ne adjon meg. Az adatok minden éjjel visszaállnak. <a href="/'+slug+'/admin">Admin felület →</a>'; bar.style.display=''; }
     document.documentElement.style.setProperty('--brand',cfg.brand);
     document.documentElement.style.setProperty('--brand-l',tint(cfg.brand,.9));
     document.getElementById('bizName').textContent=cfg.business.name;
@@ -341,6 +342,7 @@ footer a:hover{color:var(--ink)}
       '<div><dt>Szolgáltatás</dt><dd>'+U.esc(st.svc.name)+'</dd></div>'+(p?'<div><dt>Munkatárs</dt><dd>'+U.esc(p.name)+'</dd></div>':'')+
       '<div><dt>Időpont</dt><dd>'+U.longDate(st.date).replace(/^\d+\. /,'')+', '+st.time+'–'+U.ts(U.tm(st.time)+st.svc.duration)+'</dd></div>'+
       '<div><dt>Ár</dt><dd>'+U.money(st.svc.price)+'</dd></div></dl>'+
+      ((!R||cfg.demo)?'<div class="note" style="margin:14px 0 0">Ez egy bemutató: kérjük, ne valódi nevet, e-mail címet vagy telefonszámot adjon meg.</div>':'')+
       '<form class="f" id="frm" novalidate>'+
       '<div><label for="n">Teljes név</label><input id="n" autocomplete="name"></div>'+
       '<div class="two"><div><label for="e">E-mail cím</label><input id="e" type="email" autocomplete="email" placeholder="pl. nev@gmail.com"></div><div><label for="p">Telefonszám <span class="opt">(nem kötelező)</span></label><input id="p" type="tel" autocomplete="tel" placeholder="06 30 123 4567"></div></div>'+

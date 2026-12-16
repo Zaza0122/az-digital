@@ -3,27 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>A-Z Digital – Weboldalak vállalkozásoknak | Antal Zalán</title>
-<meta name="description" content="Weboldalt készítek vállalkozásoknak. Előbb elkészítem a mintádat ingyen, megmutatom, és csak utána döntesz. Szövegírás, Google-cégprofil, online foglalás, karbantartás.">
+<title>A-Z Digital – Weboldalak és foglalórendszerek vállalkozásoknak</title>
+<meta name="description" content="Egyedi weboldalak és online időpont- vagy szállásfoglaló rendszerek vállalkozásoknak. Írásos szerződés, átlátható árak, ingyenes minta döntés előtt.">
 <link rel="canonical" href="https://az-digital.hu/">
-<meta name="theme-color" content="#F6F5F1">
+<meta name="theme-color" content="#121415">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="hu_HU">
 <meta property="og:site_name" content="A-Z Digital">
 <meta property="og:url" content="https://az-digital.hu/">
-<meta property="og:title" content="Előbb látod a weboldaladat. Utána döntesz. – A-Z Digital">
-<meta property="og:description" content="Antal Zalán vagyok, weboldalakat készítek vállalkozásoknak. A mintát ingyen elkészítem, és megmutatom.">
+<meta property="og:title" content="A-Z Digital – Weboldalak, amelyek méltók a vállalkozásodhoz">
+<meta property="og:description" content="Egyedi weboldalak és online foglalórendszerek vállalkozásoknak. Mielőtt döntenél, ingyen megmutatom, hogyan nézne ki a te oldalad.">
 <meta property="og:image" content="https://az-digital.hu/og-kep.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A-Z Digital – Előbb látod a weboldaladat. Utána döntesz.">
+<meta property="og:image:alt" content="A-Z Digital – Weboldalak, amelyek méltók a vállalkozásodhoz.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/familjen-grotesk-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-400-700-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" href="/assets/img/mandula-asztali.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -33,7 +35,8 @@
   "url": "https://az-digital.hu/",
   "email": "info@az-digital.hu",
   "image": "https://az-digital.hu/og-kep.png",
-  "description": "Weboldalkészítés vállalkozásoknak: ingyenes mintaoldal, szövegírás, Google-cégprofil rendbetétele, online időpont- és szállásfoglalás, havi karbantartás.",
+  "logo": "https://az-digital.hu/assets/img/apple-touch-icon.png",
+  "description": "Egyedi weboldalak, meglévő weboldalak megújítása, online időpont- és szállásfoglaló rendszerek, Google-cégprofil rendbetétele és havi karbantartás vállalkozásoknak.",
   "founder": { "@type": "Person", "name": "Antal Zalán" },
   "areaServed": { "@type": "Country", "name": "Magyarország" },
   "knowsLanguage": "hu"
@@ -44,34 +47,36 @@
 <a class="skip" href="#tartalom">Ugrás a tartalomra</a>
 
 <header class="site-header" id="top">
-  <div class="wrap">
+  <div class="wrap hdr">
     <a class="brand" href="/" aria-label="A-Z Digital – kezdőlap">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#12191C"/><path fill="#F6F5F1" fill-rule="evenodd" d="M9 47 17 17h7l8 30h-6.3l-1.5-5.6h-7.5L15.3 47Zm8.8-11h5L20.3 26Z"/><path d="M33.5 32h6" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/><path d="m38.6 27 5.4 5-5.4 5Z" fill="#FF6A13"/><path fill="#F6F5F1" d="M45 17h13v6l-8.6 18H58v6H45v-6l8.6-18H45Z"/></svg>
-      <span><b>A<span class="dash">-</span>Z</b> Digital</span>
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#ECEBE6"/><path fill="#121415" fill-rule="evenodd" d="M9 47 17 17h7l8 30h-6.3l-1.5-5.6h-7.5L15.3 47Zm8.8-11h5L20.3 26Z"/><path d="M33.5 32h6" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/><path d="m38.6 27 5.4 5-5.4 5Z" fill="#FF6A13"/><path fill="#121415" d="M45 17h13v6l-8.6 18H58v6H45v-6l8.6-18H45Z"/></svg>
+      <span class="brand-tx"><b>A-Z Digital</b><small>weboldalak · rendszerek</small></span>
     </a>
     <nav class="nav" aria-label="Fő navigáció">
       <ul>
+        <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
         <li><a href="#munkak">Munkák</a></li>
-        <li><a href="#hogyan">Hogyan dolgozom</a></li>
+        <li><a href="#hogyan">Folyamat</a></li>
         <li><a href="#arak">Árak</a></li>
         <li><a href="#kerdesek">Kérdések</a></li>
       </ul>
     </nav>
-    <a class="btn btn--ink header-cta" href="#kapcsolat">Írj nekem <span class="arr" aria-hidden="true">→</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobilmenu">Menü <span class="bars" aria-hidden="true"></span></button>
+    <a class="btn btn--acc hdr-cta" href="#kapcsolat">Ajánlatkérés <span class="arr" aria-hidden="true">→</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobilmenu"><span class="vh">Menü megnyitása</span><span class="bars" aria-hidden="true"></span></button>
   </div>
 </header>
 
 <div class="mobile-menu" id="mobilmenu" aria-label="Menü">
   <ul>
-    <li><a href="#munkak">Munkák <span>01</span></a></li>
-    <li><a href="#hogyan">Hogyan dolgozom <span>02</span></a></li>
-    <li><a href="#arak">Árak <span>03</span></a></li>
-    <li><a href="#kerdesek">Kérdések <span>04</span></a></li>
-    <li><a href="#kapcsolat">Kapcsolat <span>05</span></a></li>
+    <li><a href="#szolgaltatasok"><span>01</span>Szolgáltatások</a></li>
+    <li><a href="#munkak"><span>02</span>Munkák</a></li>
+    <li><a href="#hogyan"><span>03</span>Folyamat</a></li>
+    <li><a href="#arak"><span>04</span>Árak</a></li>
+    <li><a href="#kerdesek"><span>05</span>Kérdések</a></li>
+    <li><a href="#kapcsolat"><span>06</span>Kapcsolat</a></li>
   </ul>
   <div class="mm-foot">
-    <a class="btn btn--signal" href="#kapcsolat">Kérem az ingyenes mintát <span class="arr" aria-hidden="true">→</span></a>
+    <a class="btn btn--acc" href="#kapcsolat">Ingyenes mintát kérek <span class="arr" aria-hidden="true">→</span></a>
     <a class="mm-mail" href="mailto:info@az-digital.hu">info@az-digital.hu</a>
   </div>
 </div>
@@ -80,185 +85,169 @@
 
 <!-- ================= HERO ================= -->
 <section class="hero" aria-labelledby="hero-title">
-  <div class="wrap grid">
-    <h1 class="hero-title" id="hero-title">
-      <span class="l"><span>Előbb látod a weboldaladat.</span></span>
-      <span class="l l2"><span>Utána döntesz.</span></span>
-    </h1>
-
+  <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="lead rise">Antal Zalán vagyok, weboldalakat készítek vállalkozásoknak. Mielőtt bármiről megállapodnánk, elkészítem a vállalkozásod weboldalának mintáját, és megmutatom. Ha tetszik, befejezzük együtt. Ha nem, nem tartozol semmivel.</p>
-      <div class="hero-actions rise d1">
-        <a class="btn btn--signal" href="#kapcsolat">Kérem az ingyenes mintát <span class="arr" aria-hidden="true">→</span></a>
-        <a class="link" href="#munkak">Megnézem a munkáidat</a>
+      <p class="eyebrow rise"><span class="pulse" aria-hidden="true"></span>Weboldalak és foglalórendszerek vállalkozásoknak</p>
+      <h1 class="hero-title rise" id="hero-title">Weboldalak, amelyek méltók a&nbsp;vállalkozásodhoz.</h1>
+      <p class="lead rise d1">Egyedi weboldalakat és online foglalórendszereket készítek – a tervezéstől és a szövegektől az üzemeltetésig. Végig közvetlenül velem egyeztetsz, és mielőtt bármiről döntenél, ingyen megmutatom, hogyan nézne ki a te oldalad.</p>
+      <div class="hero-actions rise d2">
+        <a class="btn btn--acc btn--lg" href="#kapcsolat">Ingyenes mintát kérek <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost btn--lg" href="#munkak">Megnézem a munkáimat</a>
       </div>
-      <p class="hero-mail rise d2">Vagy írj közvetlenül: <a href="mailto:info@az-digital.hu">info@az-digital.hu</a></p>
+      <ul class="hero-facts rise d3">
+        <li><b>Ingyenes minta</b><span>döntés előtt látod az oldalad</span></li>
+        <li><b>Saját foglalórendszer</b><span>időpontra és szállásra</span></li>
+        <li><b>Írásos szerződés</b><span>számla, előre egyeztetett díjak</span></li>
+      </ul>
     </div>
 
-    <div class="hero-visual rise d1">
-      <figure class="shot">
-        <div class="frame">
-          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>mandula-szalon · bemutatóprojekt</span></div>
-          <img src="/assets/img/mandula-asztali.webp" width="1440" height="900" alt="A Mandula Szalon bemutató weboldalának nyitóképe asztali gépen: nagy főcím, időpontkérő gomb és a szabad időpontok." fetchpriority="high">
-        </div>
-        <div class="phone"><img src="/assets/img/bella-2.webp" width="520" height="1066" alt="A Bella Szalon bemutató foglalóoldala telefonon: nap és időpont kiválasztása."></div>
-        <span class="note n1" aria-hidden="true">weboldal <span class="ln" style="--w:36px"></span></span>
-        <span class="note note--r n2" aria-hidden="true">és hozzá online foglalás <span class="ln" style="--w:40px"></span></span>
-      </figure>
-      <p class="hero-cap"><span>Bemutatóprojektek, kitalált vállalkozásoknak</span><a class="link" href="#munkak">Mind <span class="arr" aria-hidden="true">↓</span></a></p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= BEMUTATKOZÁS ================= -->
-<section class="sec about" id="rolam" aria-labelledby="rolam-title">
-  <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Rólam</span></div>
-    <div class="grid">
-      <h2 class="vh" id="rolam-title">Rólam</h2>
-      <p class="about-statement rise">Egyedül dolgozom. Ez azt jelenti, hogy <em>az első e-mailtől az utolsó módosításig velem beszélsz</em>, nem egy ügyfélszolgálattal.</p>
-      <div class="about-body rise d1">
-        <p>A weboldalt én tervezem meg, én írom meg a szövegeit, én teszem fel a netre, és utána is én tartom karban. Nem passzollak tovább senkihez, és nem kell kitalálnod, kit keress, ha valamit módosítani szeretnél.</p>
-        <p>Vállalkozóként tudom, mennyit számít az első benyomás. Sokan előbb a neten néznek utána valakinek, és csak utána keresik meg. Azon dolgozom, hogy amit ott találnak rólad, legyen ugyanolyan igényes, mint a munkád.</p>
-        <div class="sign">
-          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#0B5563"/><path fill="#F6F5F1" fill-rule="evenodd" d="M9 47 17 17h7l8 30h-6.3l-1.5-5.6h-7.5L15.3 47Zm8.8-11h5L20.3 26Z"/><path d="M33.5 32h6" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/><path d="m38.6 27 5.4 5-5.4 5Z" fill="#FF6A13"/><path fill="#F6F5F1" d="M45 17h13v6l-8.6 18H58v6H45v-6l8.6-18H45Z"/></svg>
-          <div><b>Antal Zalán</b><span>A-Z Digital · egyéni vállalkozó</span></div>
-        </div>
+    <figure class="hero-visual rise d1">
+      <div class="frame">
+        <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>az-digital.hu/munkak/mandula-szalon</span></div>
+        <img src="/assets/img/mandula-asztali.webp" width="1440" height="900" alt="A Mandula Szalon bemutató weboldalának nyitóképe asztali gépen, sötét módban." fetchpriority="high">
       </div>
-    </div>
+      <div class="phone"><img src="/assets/img/bella-2.webp" width="520" height="1066" alt="A Bella Szalon bemutató foglalóoldala telefonon: munkatárs, nap és időpont kiválasztása."></div>
+      <span class="callout c1" aria-hidden="true"><i>01</i>weboldal</span>
+      <span class="callout c2" aria-hidden="true"><i>02</i>online foglalás</span>
+      <figcaption>Bemutatóprojektek · <a href="#munkak">mind a négy megnyitható</a></figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ================= SZOLGÁLTATÁSOK ================= -->
-<section class="sec services" id="mit-kapsz" aria-labelledby="mit-kapsz-title">
+<section class="sec services" id="szolgaltatasok" aria-labelledby="szolg-title">
+  <span class="anchor" id="mit-kapsz" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Mit kapsz tőlem</span></div>
-    <div class="grid">
-      <h2 class="sec-title services-intro rise" id="mit-kapsz-title">Egy oldal, ami elmondja helyetted, amit kell.</h2>
-      <p class="services-aside rise d1">Nem funkciólistát árulok. Azt szeretném, hogy aki rád talál, gyorsan megértse, mit csinálsz, és könnyen fel tudja venni veled a kapcsolatot.</p>
+    <header class="sec-h">
+      <p class="idx rise"><span>01</span>Szolgáltatások</p>
+      <h2 class="sec-title rise" id="szolg-title">Weboldaltól a&nbsp;foglalórendszerig.</h2>
+      <p class="sec-intro rise d1">Van, akinek egy jól megírt, gyors bemutatkozó oldal kell, és van, akinek olyan rendszer, amely a foglalásokat is kezeli. Mindkettőt vállalom, ugyanazzal a gondossággal – és ugyanazzal a kapcsolattartóval.</p>
+    </header>
+
+    <div class="svc-grid">
+      <div class="svc-web">
+        <h3 class="svc-k rise">Weboldalak</h3>
+        <ol class="svc-list">
+          <li class="rise"><span class="n">01</span><div><h4>Egyedi weboldal</h4><p>A vállalkozásodra tervezett oldal: átgondolt szerkezet, megírt szövegek, gyors betöltés és kifogástalan mobilnézet. Egyoldalas bemutatkozótól a több aloldalas oldalig.</p></div></li>
+          <li class="rise"><span class="n">02</span><div><h4>Meglévő weboldal megújítása</h4><p>Átveszem a régi oldalad tartalmát, és korszerű, áttekinthető oldalt építek a helyére – a megszokott címeden.</p></div></li>
+          <li class="rise"><span class="n">03</span><div><h4>Google-cégprofil rendbetétele</h4><p>Kategória, nyitvatartás, leírás, fotók: átnézem és kijavítom, hogy a keresőben is pontos kép jelenjen meg rólad. Minden weboldal árában benne van.</p></div></li>
+          <li class="rise"><span class="n">04</span><div><h4>Havi karbantartás</h4><p>Tárhely, biztonsági mentés, a működés figyelése és a rendszeres módosítások egy havidíjban. Választható: ha nem kéred, átadom az oldalt.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="svc-sys">
+        <div class="sys-head rise">
+          <h3 class="svc-k">Digitális rendszerek</h3>
+          <span class="tag-acc">saját fejlesztés</span>
+        </div>
+        <figure class="frame sys-shot rise d1">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>admin · Bella Szalon (bemutató)</span></div>
+          <img src="/assets/img/admin-asztali.webp" width="1440" height="900" loading="lazy" decoding="async" alt="A foglalórendszer adminfelülete bemutató adatokkal: mai vendégek, heti foglalások, jóváhagyásra váró kérések.">
+        </figure>
+        <ul class="sys-list">
+          <li class="rise"><h4>Online időpontfoglalás</h4><p>Szolgáltatás, munkatárs, nap, időpont – a vendég csak a valóban szabad időpontokat látja. Várólista, lemondás foglalási kóddal, naptárba mentés.</p></li>
+          <li class="rise d1"><h4>Szállásfoglalás</h4><p>Apartmanválasztás, szabad éjszakák a naptárban, foglalási kérés jóváhagyással vagy automatikus visszaigazolással.</p></li>
+          <li class="rise"><h4>Admin- és recepciós felület</h4><p>Napi áttekintés, jóváhagyás, kézi foglalás, vendéglista és statisztika. A recepciós felület telefonra is telepíthető.</p></li>
+          <li class="rise d1"><h4>Naptár-összehangolás</h4><p>A szállásfoglaló iCal-linken át behúzza a Booking.com- és Airbnb-naptár foglalt napjait, és saját naptárlinket is ad nekik.</p></li>
+        </ul>
+        <a class="link rise" href="#rendszer-bemutatok">Próbáld ki a bemutatókban <span class="arr" aria-hidden="true">↓</span></a>
+      </div>
     </div>
-    <ol class="svc-list">
-      <li class="svc-row rise">
-        <span class="no mono">01</span>
-        <h3>Weboldal, megírt szövegekkel</h3>
-        <div class="txt">Mit csinálsz, mennyiért, mikor vagy nyitva, hol találnak meg. Úgy rakom össze, hogy az érdeklődő pár másodperc alatt megtalálja, amiért jött. A szövegeket is én írom meg, neked csak el kell mesélned a részleteket.<small>szövegírás · logó beillesztése · régi oldal tartalmának átvétele</small></div>
-      </li>
-      <li class="svc-row rise">
-        <span class="no mono">02</span>
-        <h3>Telefonon is kényelmes</h3>
-        <div class="txt">Rengeteg keresés telefonról indul, sokszor menet közben. Az oldal mobilon is gyorsan betölt és jól olvasható, a fontos gombok pedig ott vannak, ahol az ujj keresi őket.</div>
-      </li>
-      <li class="svc-row rise">
-        <span class="no mono">03</span>
-        <h3>Rendbe tett Google-cégprofil</h3>
-        <div class="txt">Sokszor nem is a weboldal hiányzik, hanem a Google-profilon rossz a kategória, régi a nyitvatartás, vagy nincs rajta egy fotó sem. Ezt is átnézem és kijavítom, külön díj nélkül.</div>
-      </li>
-      <li class="svc-row rise">
-        <span class="no mono">04</span>
-        <h3>Online foglalás, ha kell</h3>
-        <div class="txt">Szalonoknak időpontfoglaló, szállásoknak szobafoglaló recepciós felülettel. Saját fejlesztésű rendszer, a lenti bemutatókban ki is próbálhatod.<small>időpontfoglalás · várólista · lemondás kóddal · Booking.com- és Airbnb-naptár behúzása</small></div>
-      </li>
-      <li class="svc-row rise">
-        <span class="no mono">05</span>
-        <h3>Utána sem maradsz egyedül</h3>
-        <div class="txt">Új ár, szabadság, ünnepi nyitvatartás? Megírod, és átírom. A havi karbantartásban benne van a tárhely, a biztonsági mentés és a működés figyelése is.</div>
-      </li>
-    </ol>
   </div>
 </section>
 
 <!-- ================= MUNKÁK ================= -->
 <section class="sec work" id="munkak" aria-labelledby="munkak-title">
-  <span id="minta" aria-hidden="true"></span>
+  <span class="anchor" id="minta" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Munkák</span><span class="mono no">4 bemutatóprojekt</span></div>
-    <div class="grid work-top">
-      <h2 class="sec-title rise" id="munkak-title">Így néznek ki az oldalaim.</h2>
-      <p class="rise d1">Ezek bemutatóprojektek: kitalált vállalkozásoknak készítettem őket, hogy lásd, milyen munkára számíthatsz. Mindegyik élesben megnyitható, a foglalókat ki is próbálhatod. Ügyfélnek készült munkát csak a megrendelő engedélyével teszek ki.</p>
-    </div>
+    <header class="sec-h">
+      <p class="idx rise"><span>02</span>Munkák</p>
+      <h2 class="sec-title rise" id="munkak-title">Bemutatóprojektek, élesben kipróbálhatók.</h2>
+      <p class="sec-intro rise d1">Kitalált vállalkozásoknak készültek, hogy pontosan lásd, milyen munkára számíthatsz. Mindegyik megnyitható, a foglalórendszereket végig is próbálhatod. Ügyfélnek készült munkát csak a megrendelő engedélyével mutatok be.</p>
+    </header>
 
     <!-- 1 -->
     <article class="project p-wide" aria-labelledby="p1">
-      <figure class="stage shot rise">
+      <figure class="stage rise">
         <div class="frame">
           <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>mandula-szalon</span></div>
-          <img src="/assets/img/mandula-arlista.webp" width="1440" height="900" loading="lazy" decoding="async" alt="A Mandula Szalon oldalának árlistája asztali nézetben, étlapszerű, pontozott sorokkal.">
+          <img src="/assets/img/mandula-arlista.webp" width="1440" height="900" loading="lazy" decoding="async" alt="A Mandula Szalon oldalának árlistája asztali nézetben, világos módban, étlapszerű, pontozott sorokkal.">
         </div>
-        <div class="phone"><img src="/assets/img/mandula-mobil.webp" width="520" height="1066" loading="lazy" decoding="async" alt="A Mandula Szalon oldala telefonon."></div>
+        <div class="phone"><img src="/assets/img/mandula-mobil.webp" width="520" height="1066" loading="lazy" decoding="async" alt="A Mandula Szalon oldala telefonon, sötét módban."></div>
       </figure>
       <div class="meta">
-        <div class="grid">
-          <div class="rise">
-            <span class="tag">Bemutatóprojekt · szépségszalon</span>
-            <h3 id="p1">Mandula Szalon</h3>
-            <p class="desc">Elegáns, sötét hangulatú oldal egy fodrász- és kozmetikai szalonnak. Az árlista étlapként olvasható, az időpontkérés pedig minden képernyőről egy érintés.</p>
-          </div>
-          <div class="rise d1">
-            <ul class="feat">
-              <li><span>01</span>Étlapszerű árlista, kategóriákra bontva</li>
-              <li><span>02</span>Mai szabad időpontok a nyitóképen</li>
-              <li><span>03</span>Nyitvatartás, amely kiemeli a mai napot</li>
-            </ul>
-            <a class="link" href="/munkak/mandula-szalon/" target="_blank" rel="noopener">Megnyitom az oldalt <span class="arr" aria-hidden="true">↗</span><span class="vh">(új lapon nyílik)</span></a>
-          </div>
+        <div class="rise">
+          <p class="tag">Bemutatóprojekt · szépségszalon · weboldal</p>
+          <h3 id="p1">Mandula Szalon</h3>
+          <p class="desc">Elegáns oldal egy fodrász- és kozmetikai szalonnak, világos és sötét megjelenéssel. Az árlista étlapként olvasható, az időpontkérés minden képernyőről egy érintéssel elérhető.</p>
+        </div>
+        <div class="rise d1">
+          <ul class="feat">
+            <li>Étlapszerű árlista, kategóriákra bontva</li>
+            <li>Időpontkérés kiemelve, már a nyitóképen</li>
+            <li>Nyitvatartás, amely kiemeli a mai napot</li>
+            <li>Világos vagy sötét mód a készülék beállítása szerint</li>
+          </ul>
+          <a class="link" href="/munkak/mandula-szalon/" target="_blank" rel="noopener">Megnyitom az oldalt <span class="arr" aria-hidden="true">↗</span><span class="vh">(új lapon nyílik)</span></a>
         </div>
       </div>
     </article>
 
     <!-- 2 -->
-    <article class="project p-split grid" aria-labelledby="p2">
+    <article class="project p-split" aria-labelledby="p2">
       <div class="meta rise">
-        <span class="tag">Bemutatóprojekt · vízszerelés</span>
+        <p class="tag">Bemutatóprojekt · vízszerelés · weboldal</p>
         <h3 id="p2">Dél-Pesti Vízszerelő</h3>
-        <p class="desc">Vészhelyzetre tervezve: aki csőtörés miatt keres szerelőt, az első képernyőn látja, mikor érnek oda, mennyibe kerül a kiszállás, és mit kell tennie.</p>
+        <p class="desc">Vészhelyzetre tervezve: aki csőtörés miatt keres szerelőt, már az első képernyőn látja, mikor érnek oda, mennyibe kerül a kiszállás, és mit tegyen addig.</p>
         <ul class="feat">
-          <li><span>01</span>Munkalap röviden: kiszállás, garancia, ügyelet</li>
-          <li><span>02</span>Árajánlatkérő űrlap fotócsatolással</li>
-          <li><span>03</span>Mobilon végig látható hívásgomb</li>
+          <li>Munkalap röviden: kiszállás, garancia, ügyelet</li>
+          <li>Nyitvatartás szerint váltó állapotjelzés</li>
+          <li>Árajánlatkérő űrlap munkatípus szerint</li>
+          <li>Mobilon végig látható hívásgomb</li>
         </ul>
         <a class="link" href="/munkak/del-pesti-vizszerelo/" target="_blank" rel="noopener">Megnyitom az oldalt <span class="arr" aria-hidden="true">↗</span><span class="vh">(új lapon nyílik)</span></a>
       </div>
-      <figure class="stage shot rise d1">
+      <figure class="stage rise d1">
         <div class="frame">
           <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>del-pesti-vizszerelo</span></div>
-          <img src="/assets/img/vizszerelo-asztali.webp" width="1440" height="900" loading="lazy" decoding="async" alt="A Dél-Pesti Vízszerelő bemutató oldalának nyitóképe: nagy, figyelemfelkeltő főcím és a munkalap összefoglalója.">
+          <img src="/assets/img/vizszerelo-asztali.webp" width="1440" height="900" loading="lazy" decoding="async" alt="A Dél-Pesti Vízszerelő bemutató oldalának nyitóképe: figyelemfelkeltő főcím és a munkalap összefoglalója.">
         </div>
         <div class="phone"><img src="/assets/img/vizszerelo-mobil.webp" width="520" height="1066" loading="lazy" decoding="async" alt="A Dél-Pesti Vízszerelő oldala telefonon."></div>
       </figure>
     </article>
 
     <!-- 3–4 -->
-    <div class="project p-pair">
-      <article aria-labelledby="p3">
-        <figure class="duo stage rise">
+    <div class="p-pair" id="rendszer-bemutatok">
+      <article class="project" aria-labelledby="p3">
+        <figure class="duo rise">
           <div class="phone"><img src="/assets/img/bella-1.webp" width="520" height="1066" loading="lazy" decoding="async" alt="Bella Szalon foglaló: szolgáltatás kiválasztása."></div>
           <div class="phone"><img src="/assets/img/bella-2.webp" width="520" height="1066" loading="lazy" decoding="async" alt="Bella Szalon foglaló: munkatárs, nap és időpont kiválasztása."></div>
         </figure>
         <div class="meta rise d1">
-          <span class="tag">Bemutatóprojekt · időpontfoglalás</span><span class="live">működő bemutató</span>
+          <p class="tag">Bemutatóprojekt · időpontfoglalás <span class="live">működő rendszer</span></p>
           <h3 id="p3">Bella Szalon foglaló</h3>
-          <p class="desc">Szolgáltatás, munkatárs, nap, időpont: négy lépés, telefonról is gyorsan. A szalon a saját felületén látja és kezeli a foglalásokat. A bemutató adatai minden éjjel visszaállnak, nyugodtan próbálj ki egy foglalást.</p>
+          <p class="desc">Szolgáltatás, munkatárs, nap, időpont: négy lépés, telefonról is gyorsan. A szalon saját adminfelületen kezeli a foglalásokat. A bemutató adatai naponta visszaállnak.</p>
           <ul class="feat">
-            <li><span>01</span>Csak a valóban szabad időpontokat mutatja</li>
-            <li><span>02</span>Várólista a betelt napokra</li>
-            <li><span>03</span>Lemondás foglalási kóddal, naptárba mentés</li>
+            <li>Csak a valóban szabad időpontokat mutatja</li>
+            <li>Várólista a betelt napokra</li>
+            <li>Lemondás foglalási kóddal, naptárba mentés</li>
           </ul>
           <a class="link" href="/munkak/bella-szalon/" target="_blank" rel="noopener">Kipróbálom a foglalást <span class="arr" aria-hidden="true">↗</span><span class="vh">(új lapon nyílik)</span></a>
         </div>
       </article>
-      <article aria-labelledby="p4">
-        <figure class="duo stage rise d1">
+      <article class="project" aria-labelledby="p4">
+        <figure class="duo rise d1">
           <div class="phone"><img src="/assets/img/napsugar-1.webp" width="520" height="1066" loading="lazy" decoding="async" alt="Napsugár Apartmanok: apartmanok listája."></div>
           <div class="phone"><img src="/assets/img/napsugar-2.webp" width="520" height="1066" loading="lazy" decoding="async" alt="Napsugár Apartmanok: érkezés és távozás kiválasztása a naptárban."></div>
         </figure>
         <div class="meta rise d2">
-          <span class="tag">Bemutatóprojekt · szállásfoglalás</span><span class="live">működő bemutató</span>
+          <p class="tag">Bemutatóprojekt · szállásfoglalás <span class="live">működő rendszer</span></p>
           <h3 id="p4">Napsugár Apartmanok</h3>
-          <p class="desc">Apartmanválasztás, szabad éjszakák a naptárban, foglalás jutalék nélkül. A szállásadó telefonra telepíthető recepciós alkalmazásban kezeli a vendégeket.</p>
+          <p class="desc">Apartmanválasztás, szabad éjszakák a naptárban, foglalás jutalék nélkül. A szállásadó telefonra telepíthető recepciós felületen kezeli a vendégeket.</p>
           <ul class="feat">
-            <li><span>01</span>Szabad és foglalt napok egy pillantással</li>
-            <li><span>02</span>Booking.com- és Airbnb-naptár automatikus behúzása</li>
-            <li><span>03</span>Recepciós alkalmazás a szállásadónak</li>
+            <li>Szabad és foglalt napok egy pillantással</li>
+            <li>Booking.com- és Airbnb-naptár behúzása iCal-linkkel</li>
+            <li>Recepciós felület a szállásadónak</li>
           </ul>
           <a class="link" href="/munkak/napsugar-apartmanok/" target="_blank" rel="noopener">Kipróbálom a foglalást <span class="arr" aria-hidden="true">↗</span><span class="vh">(új lapon nyílik)</span></a>
         </div>
@@ -267,78 +256,90 @@
   </div>
 </section>
 
-<!-- ================= FOLYAMAT ================= -->
-<section class="sec process" id="hogyan" aria-labelledby="hogyan-title">
+<!-- ================= RÓLAM ================= -->
+<section class="sec about" id="rolam" aria-labelledby="rolam-title">
   <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Hogyan dolgozom</span></div>
-    <h2 class="sec-title rise" id="hogyan-title">A-tól Z-ig, kerülőutak nélkül.</h2>
-    <ol class="steps">
-      <li class="step rise">
-        <span class="letter" aria-hidden="true">A</span>
-        <h3>Írsz pár sort</h3>
-        <p>Mivel foglalkozol, van-e már weboldalad vagy Google-profilod. Ennyi elég az induláshoz.</p>
-      </li>
-      <li class="step rise d1">
-        <span class="letter" aria-hidden="true">B</span>
-        <h3>Elkészítem a mintát</h3>
-        <p>Ingyen, kötelezettség nélkül. Megmutatom, te pedig elmondod, mit gondolsz róla.</p>
-      </li>
-      <li class="step rise d2">
-        <span class="letter" aria-hidden="true">C</span>
-        <h3>Véglegesítjük</h3>
-        <p>A saját fotóiddal és adataiddal. Két módosítási kör benne van az árban.</p>
-      </li>
-      <li class="step-gap" aria-hidden="true"><span class="draw"></span></li>
-      <li class="step step--z rise d3">
-        <span class="letter" aria-hidden="true">Z</span>
-        <h3>Felkerül a netre</h3>
-        <p>A saját címeden (pl. cegneved.hu), a te nevedre. Átadáskor közösen végignézzük, és számlát adok.</p>
-      </li>
-    </ol>
-    <div class="process-note rise">
-      <span><b>Általában néhány nap</b> az elkészítés, miután megkaptam a fotókat és az adatokat.</span>
-      <span><b>Írásos szerződés</b> rögzíti, mit kapsz és mennyiért.</span>
+    <header class="sec-h sec-h--slim">
+      <p class="idx rise"><span>03</span>Rólam</p>
+      <h2 class="vh" id="rolam-title">Rólam</h2>
+    </header>
+    <div class="about-grid">
+      <p class="about-statement rise">Antal Zalán vagyok, az A-Z Digital alapítója. A tervezést, a fejlesztést és az üzemeltetést egy kézben tartom – <em>így mindig pontosan tudod, ki felel az oldaladért.</em></p>
+      <div class="about-body rise d1">
+        <p>Minden munkát személyesen viszek végig az első egyeztetéstől az átadásig, és utána is hozzám fordulhatsz. Ez rövid döntési utakat, gyors válaszokat és következetes minőséget jelent.</p>
+        <p>Vállalkozóként tudom, hogy egy weboldal nem öncél. Az a dolga, hogy aki rád talál, gyorsan megértse, mit kínálsz, megbízzon benned, és könnyen felvegye veled a kapcsolatot. Ehhez igazítok minden döntést, a szerkezettől a betűméretig.</p>
+        <div class="sign">
+          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#ECEBE6"/><path fill="#121415" fill-rule="evenodd" d="M9 47 17 17h7l8 30h-6.3l-1.5-5.6h-7.5L15.3 47Zm8.8-11h5L20.3 26Z"/><path d="M33.5 32h6" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/><path d="m38.6 27 5.4 5-5.4 5Z" fill="#FF6A13"/><path fill="#121415" d="M45 17h13v6l-8.6 18H58v6H45v-6l8.6-18H45Z"/></svg>
+          <div><b>Antal Zalán</b><span>A-Z Digital · egyéni vállalkozó</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= VÁLLALÁSOK ================= -->
-<section class="sec promise" id="miert" aria-labelledby="miert-title">
+<!-- ================= FOLYAMAT ================= -->
+<section class="sec process" id="hogyan" aria-labelledby="hogyan-title">
   <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Miért velem</span></div>
-    <div class="grid">
-      <h2 class="sec-title promise-title rise" id="miert-title">Amit vállalok, és amit nem ígérek.</h2>
-      <div class="promise-col rise">
-        <h3>Amit vállalok</h3>
-        <ul>
-          <li><b>Előbb látod, utána fizetsz.</b><span>A minta ingyenes. Ha nem tetszik, nem tartozol semmivel.</span></li>
-          <li><b>Az oldal a tiéd.</b><span>A cím a te nevedre kerül, és ha egyszer felmondod a karbantartást, átadom az oldalt.</span></li>
-          <li><b>Érthetően beszélek.</b><span>Nem kell semmihez értened. Ha valami nem világos, elmagyarázom.</span></li>
-          <li><b>Mindenről számlát adok.</b><span>Az ár a végösszeg, áfa nem jön hozzá.</span></li>
-        </ul>
-      </div>
-      <div class="promise-col promise-col--not rise d1">
-        <h3>Amit nem ígérek</h3>
-        <ul>
-          <li><b>Első helyet a Google-ben.</b><span>Ezt tisztességesen senki nem tudja megígérni. Azt viszont igen, hogy rendben lesz minden, ami rajtad múlik.</span></li>
-          <li><b>Garantált ügyfélszámot.</b><span>Egy jó weboldal sokat segít, hogy rád találjanak és megbízzanak benned. Csodát nem tesz.</span></li>
-          <li><b>Hogy holnapra kész.</b><span>Inkább legyen jó, mint kapkodott. A legtöbb oldal néhány nap alatt elkészül.</span></li>
-        </ul>
-      </div>
-    </div>
+    <header class="sec-h">
+      <p class="idx rise"><span>04</span>Folyamat</p>
+      <h2 class="sec-title rise" id="hogyan-title">A-tól Z-ig, átlátható lépésekben.</h2>
+      <p class="sec-intro rise d1">Minden lépésnél tudod, hol tartunk, mi következik, és mit kérek tőled. A minta elkészítése semmire nem kötelez.</p>
+    </header>
+    <ol class="steps">
+      <li class="step rise">
+        <span class="letter" aria-hidden="true">A</span>
+        <h3>Megkeresés</h3>
+        <p>Írd meg, mivel foglalkozol, és mire lenne szükséged. Ha van már weboldalad vagy Google-profilod, küldd el a linket.</p>
+      </li>
+      <li class="step rise d1">
+        <span class="letter" aria-hidden="true">B</span>
+        <h3>Ingyenes minta</h3>
+        <p>Elkészítem az oldalad mintáját, és megmutatom. Kötelezettség nélkül: ha nem győz meg, nem tartozol semmivel.</p>
+      </li>
+      <li class="step rise d2">
+        <span class="letter" aria-hidden="true">C</span>
+        <h3>Véglegesítés, írásban rögzítve</h3>
+        <p>Szerződésben rögzítjük, mit kapsz és mennyiért. A saját fotóiddal és adataiddal véglegesítem az oldalt, két módosítási körrel.</p>
+      </li>
+      <li class="step step--z rise d3">
+        <span class="letter" aria-hidden="true">Z</span>
+        <h3>Átadás és élesítés</h3>
+        <p>Az oldal a saját címeden, a te nevedre kerül fel. Átadáskor közösen végignézzük, és számlát adok.</p>
+      </li>
+    </ol>
+    <p class="process-note rise"><b>Átfutás:</b> a legtöbb oldal a fotók és az adatok beérkezése után néhány nap alatt elkészül. Nagyobb, több aloldalas munkánál vagy foglalórendszernél előre egyeztetjük a határidőt.</p>
+  </div>
+</section>
+
+<!-- ================= EGYÜTTMŰKÖDÉS ================= -->
+<section class="sec trust" id="miert" aria-labelledby="miert-title">
+  <div class="wrap">
+    <header class="sec-h">
+      <p class="idx rise"><span>05</span>Együttműködés</p>
+      <h2 class="sec-title rise" id="miert-title">Átlátható feltételek, személyes felelősség.</h2>
+    </header>
+    <ul class="trust-grid">
+      <li class="rise"><h3>Írásos szerződés</h3><p>Az együttműködés elején írásban rögzítjük, mit kapsz, mennyiért és milyen feltételekkel.</p></li>
+      <li class="rise d1"><h3>Előre egyeztetett díjak</h3><p>Az árat a minta után, a részletek ismeretében adom meg. Ami nincs benne az ajánlatban, azt csak előzetes egyeztetés után végzem el.</p></li>
+      <li class="rise d2"><h3>Számla minden tételről</h3><p>Alanyi adómentes vagyok, ezért az árak végösszegek: áfa nem jön hozzájuk.</p></li>
+      <li class="rise"><h3>Közvetlen kapcsolat</h3><p>Végig velem egyeztetsz – e-mailben, és ha kéred, telefonon vagy személyesen is.</p></li>
+      <li class="rise d1"><h3>Az oldal a tiéd</h3><p>A domain a te nevedre kerül. Ha a karbantartást egyszer felmondod, átadom az oldalt.</p></li>
+      <li class="rise d2"><h3>Támogatás az átadás után</h3><p>Havi karbantartással a módosításokat és a működés figyelését is vállalom. Új funkcióra, nagyobb bővítésre külön ajánlatot adok.</p></li>
+    </ul>
+    <p class="trust-note rise">Keresőtalálati helyezést vagy ügyfélszámot tisztességesen senki nem garantálhat. Amit vállalok: gyors, áttekinthető, technikailag rendezett oldal, amely jó alapot ad mindkettőhöz.</p>
   </div>
 </section>
 
 <!-- ================= ÁRAK ================= -->
 <section class="sec pricing" id="arak" aria-labelledby="arak-title">
   <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Árak</span></div>
-    <div class="grid pricing-top">
-      <h2 class="sec-title rise" id="arak-title">Mennyibe kerül?</h2>
-      <p class="lead rise d1">Alanyi adómentes vagyok, ezért az itt látott árak végösszegek, áfa nem jön hozzájuk. A pontos árat a minta után, a részletek ismeretében mondom meg.</p>
-    </div>
+    <header class="sec-h">
+      <p class="idx rise"><span>06</span>Árak</p>
+      <h2 class="sec-title rise" id="arak-title">Átlátható árak, előre.</h2>
+      <p class="sec-intro rise d1">Alanyi adómentes vagyok, ezért az itt látott árak végösszegek. A pontos árat a minta után, a részletek ismeretében adom meg.</p>
+    </header>
 
-    <div class="grid price-block">
+    <div class="price-block">
       <div class="price-list rise">
         <div class="block-h"><h3>Weboldal elkészítése</h3><span>egyszeri díj</span></div>
         <ul class="menu">
@@ -355,21 +356,24 @@
       </div>
       <div class="price-incl rise d1">
         <div class="block-h"><h3>Benne van az árban</h3></div>
-        <ul>
+        <ul class="ticks">
           <li>A szövegek megírása</li>
           <li>A logód beillesztése</li>
           <li>A régi oldalad tartalmának átvétele</li>
           <li>Két módosítási kör</li>
           <li>A Google-cégprofilod rendbetétele</li>
         </ul>
-        <p>A cím (például cegneved.hu) a te nevedre kerül. Az éves díja nagyjából 3–5 ezer forint, ezt közvetlenül te fizeted.</p>
+        <dl class="costs">
+          <div><dt>Domain (pl. cegneved.hu)</dt><dd>a te nevedre kerül, éves díja kb. 3–5 ezer Ft, közvetlenül te fizeted</dd></div>
+          <div><dt>Tárhely</dt><dd>a havi karbantartás része; karbantartás nélkül átadom az oldalt, és a tárhelyről te gondoskodsz</dd></div>
+        </dl>
       </div>
     </div>
 
     <div class="maint">
-      <div class="grid maint-head">
+      <div class="maint-head">
         <h3 class="rise">Havi karbantartás</h3>
-        <p class="rise d1">Nem kötelező: ha nem kéred, átadom az oldalt, és te kezeled. Ha kéred, az első hónap ingyenes, és bármikor lemondhatod.</p>
+        <p class="rise d1">Választható. Ha kéred, az első hónap ingyenes, és 30 napos felmondással bármikor lemondhatod. Ha nem kéred, átadom az oldalt, és te kezeled.</p>
       </div>
       <div class="rise">
         <table class="ptable">
@@ -385,149 +389,149 @@
           <tbody>
             <tr><th scope="row">Tárhely, biztonságos kapcsolat, biztonsági mentés</th><td><span class="yes" role="img" aria-label="benne van"></span></td><td class="rec"><span class="yes" role="img" aria-label="benne van"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
             <tr><th scope="row">A működés figyelése, hiba esetén javítás</th><td><span class="yes" role="img" aria-label="benne van"></span></td><td class="rec"><span class="yes" role="img" aria-label="benne van"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
-            <tr><th scope="row">A cím lejáratának figyelése</th><td><span class="yes" role="img" aria-label="benne van"></span></td><td class="rec"><span class="yes" role="img" aria-label="benne van"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
+            <tr><th scope="row">A domain lejáratának figyelése</th><td><span class="yes" role="img" aria-label="benne van"></span></td><td class="rec"><span class="yes" role="img" aria-label="benne van"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
             <tr><th scope="row">Kisebb módosítás havonta</th><td><b>2</b></td><td class="rec"><b>5</b></td><td><b>10</b></td></tr>
             <tr><th scope="row">Google-profil adatainak frissítése (pl. ünnepi nyitvatartás)</th><td><span class="no" role="img" aria-label="nincs benne"></span></td><td class="rec"><span class="yes" role="img" aria-label="benne van"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
             <tr><th scope="row">Új fotók, munkák feltöltése</th><td><span class="no" role="img" aria-label="nincs benne"></span></td><td class="rec"><span class="yes" role="img" aria-label="benne van"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
             <tr><th scope="row">Google-profil rendszeres gondozása (új fotók, bejegyzések)</th><td><span class="no" role="img" aria-label="nincs benne"></span></td><td class="rec"><span class="no" role="img" aria-label="nincs benne"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
             <tr><th scope="row">Évente egy kisebb bővítés ingyen (pl. új rész, akció)</th><td><span class="no" role="img" aria-label="nincs benne"></span></td><td class="rec"><span class="no" role="img" aria-label="nincs benne"></span></td><td><span class="yes" role="img" aria-label="benne van"></span></td></tr>
-            <tr><th scope="row">Válasz</th><td><span class="no" role="img" aria-label="nincs vállalt határidő"></span></td><td class="rec">1 munkanapon belül</td><td>még aznap</td></tr>
+            <tr><th scope="row">Válaszidő</th><td><span class="no" role="img" aria-label="nincs vállalt határidő"></span></td><td class="rec">1 munkanapon belül</td><td>még aznap</td></tr>
           </tbody>
         </table>
 
         <div class="pkg-cards">
           <div class="pkg"><div class="pkg-h"><b>Alap</b><span>4 990 Ft<small>/hó</small></span></div><p class="py">évente 49 900 Ft</p>
-            <ul><li>Tárhely, biztonságos kapcsolat, biztonsági mentés</li><li>A működés figyelése, hiba esetén javítás</li><li>A cím lejáratának figyelése</li><li>Havonta 2 kisebb módosítás</li></ul></div>
-          <div class="pkg"><span class="rec-badge">a legtöbbeknek ezt ajánlom</span><div class="pkg-h"><b>Gondtalan</b><span>7 990 Ft<small>/hó</small></span></div><p class="py">évente 79 900 Ft</p>
-            <ul><li>Minden, ami az Alapban</li><li>Havonta 5 kisebb módosítás</li><li>Google-profil adatainak frissítése (pl. ünnepi nyitvatartás)</li><li>Új fotók, munkák feltöltése</li><li>Válasz 1 munkanapon belül</li></ul></div>
+            <ul class="ticks"><li>Tárhely, biztonságos kapcsolat, biztonsági mentés</li><li>A működés figyelése, hiba esetén javítás</li><li>A domain lejáratának figyelése</li><li>Havonta 2 kisebb módosítás</li></ul></div>
+          <div class="pkg pkg--rec"><span class="rec-badge">a legtöbbeknek ezt ajánlom</span><div class="pkg-h"><b>Gondtalan</b><span>7 990 Ft<small>/hó</small></span></div><p class="py">évente 79 900 Ft</p>
+            <ul class="ticks"><li>Minden, ami az Alapban</li><li>Havonta 5 kisebb módosítás</li><li>Google-profil adatainak frissítése (pl. ünnepi nyitvatartás)</li><li>Új fotók, munkák feltöltése</li><li>Válasz 1 munkanapon belül</li></ul></div>
           <div class="pkg"><div class="pkg-h"><b>Prémium</b><span>9 990 Ft<small>/hó</small></span></div><p class="py">évente 99 900 Ft</p>
-            <ul><li>Minden, ami a Gondtalanban</li><li>Havonta 10 kisebb módosítás</li><li>Google-profil rendszeres gondozása (új fotók, bejegyzések)</li><li>Évente egy kisebb bővítés ingyen</li><li>Válasz még aznap</li></ul></div>
+            <ul class="ticks"><li>Minden, ami a Gondtalanban</li><li>Havonta 10 kisebb módosítás</li><li>Google-profil rendszeres gondozása (új fotók, bejegyzések)</li><li>Évente egy kisebb bővítés ingyen</li><li>Válasz még aznap</li></ul></div>
         </div>
 
-        <div class="maint-foot">
-          <span><b>Az első hónap ingyenes.</b></span>
-          <span><b>Éves fizetésnél</b> 10 havi díjat fizetsz, 2 hónap ajándék.</span>
-          <span><b>30 napos felmondás,</b> bármikor.</span>
-          <span>Új aloldal, új funkció vagy nagyobb átalakítás: külön ajánlat.</span>
-        </div>
+        <ul class="maint-foot">
+          <li><b>Az első hónap ingyenes</b></li>
+          <li><b>Éves fizetésnél</b> 10 havi díjat fizetsz, 2 hónap ajándék</li>
+          <li><b>30 napos felmondás,</b> bármikor</li>
+          <li>Új aloldal, új funkció vagy nagyobb átalakítás: külön ajánlat</li>
+        </ul>
       </div>
     </div>
 
     <!-- ÁRBECSLŐ -->
     <div class="calc" id="arbecslo">
-      <div class="grid">
-        <form class="calc-q" id="calcForm" aria-labelledby="arbecslo-title" onsubmit="return false">
-          <h3 id="arbecslo-title">Mennyibe kerülne a te oldalad?</h3>
-          <p class="intro">Kattints végig a kérdéseken, és jobb oldalt látod a becsült árat. A pontos árat a minta után mondom meg.</p>
+      <form class="calc-q" id="calcForm" aria-labelledby="arbecslo-title" onsubmit="return false">
+        <p class="idx"><span>→</span>Árbecslő</p>
+        <h3 id="arbecslo-title">Mennyibe kerülne a te oldalad?</h3>
+        <p class="intro">Válaszolj a négy kérdésre, és azonnal látod a becsült árat. A pontos árat a minta után adom meg.</p>
 
-          <fieldset class="cq">
-            <legend><span>1/4</span>Hány oldalas legyen?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="pg" value="1" checked><span><span><b>Egyoldalas</b><small>minden egy oldalon</small></span></span></label>
-              <label class="opt"><input type="radio" name="pg" value="2"><span><span><b>2–5 aloldal</b><small>pl. szolgáltatások, galéria, kapcsolat</small></span></span></label>
-              <label class="opt"><input type="radio" name="pg" value="3"><span><span><b>5-nél több aloldal</b><small>nagyobb, összetettebb oldal</small></span></span></label>
-            </div>
-          </fieldset>
-
-          <fieldset class="cq">
-            <legend><span>2/4</span>Mi kerüljön még rá?</legend>
-            <div class="opts">
-              <label class="opt"><input type="checkbox" name="ex" value="gal" data-name="Galéria"><span><span><b>Galéria</b><small>fotók a munkáidról</small></span></span></label>
-              <label class="opt"><input type="checkbox" name="ex" value="price" data-name="Árlista"><span><span><b>Árlista</b><small>áttekinthető táblázat</small></span></span></label>
-              <label class="opt"><input type="checkbox" name="ex" value="lang" data-name="Két nyelv"><span><span><b>Két nyelv</b><small>magyar és angol</small></span></span></label>
-              <label class="opt"><input type="checkbox" name="ex" value="book" data-name="Online időpontfoglalás"><span><span><b>Online időpontfoglalás</b><small>szabad időpontok, automatikus visszaigazolás</small></span></span></label>
-            </div>
-          </fieldset>
-
-          <fieldset class="cq">
-            <legend><span>3/4</span>Képek</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="ph" value="0" checked><span><span><b>Vannak saját képeim</b><small>elküldöm őket</small></span></span></label>
-              <label class="opt"><input type="radio" name="ph" value="1"><span><span><b>Segíts a képekkel</b><small>válogatás, szerkesztés</small></span></span></label>
-            </div>
-          </fieldset>
-
-          <fieldset class="cq">
-            <legend><span>4/4</span>Havi karbantartás</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="mt" value="4990" checked><span><span><b>Alap</b><small>4 990 Ft/hó</small></span></span></label>
-              <label class="opt"><input type="radio" name="mt" value="7990"><span><span><b>Gondtalan</b><small>7 990 Ft/hó</small></span></span></label>
-              <label class="opt"><input type="radio" name="mt" value="9990"><span><span><b>Prémium</b><small>9 990 Ft/hó</small></span></span></label>
-              <label class="opt"><input type="radio" name="mt" value="0"><span><span><b>Nem kérek</b><small>átadod, én kezelem</small></span></span></label>
-            </div>
-          </fieldset>
-        </form>
-
-        <aside class="calc-r" aria-label="Becsült ár">
-          <div class="result" aria-live="polite">
-            <span class="mono">Becsült ár</span>
-            <div class="big" id="cRange">55 000 – 85 000 Ft</div>
-            <div class="once">egyszeri díj</div>
-            <div class="monthly" id="cMonth">+ Alap karbantartás: 4 990 Ft/hó</div>
-            <span class="free" id="cFree">az első hónap ingyenes</span>
-            <p class="fine">A mintaoldal ingyenes és kötelezettség nélküli. A pontos árat a felmérés után mondom meg.</p>
-            <button class="btn btn--signal" type="button" id="cAttach">Ezzel kérek ajánlatot <span class="arr" aria-hidden="true">→</span></button>
-            <p class="attached" id="cAttached"></p>
+        <fieldset class="cq">
+          <legend><span>1/4</span>Hány oldalas legyen?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="pg" value="1" checked><span><b>Egyoldalas</b><small>minden egy oldalon</small></span></label>
+            <label class="opt"><input type="radio" name="pg" value="2"><span><b>2–5 aloldal</b><small>pl. szolgáltatások, galéria, kapcsolat</small></span></label>
+            <label class="opt"><input type="radio" name="pg" value="3"><span><b>5-nél több aloldal</b><small>nagyobb, összetettebb oldal</small></span></label>
           </div>
-        </aside>
-      </div>
+        </fieldset>
+
+        <fieldset class="cq">
+          <legend><span>2/4</span>Mi kerüljön még rá?</legend>
+          <div class="opts">
+            <label class="opt"><input type="checkbox" name="ex" value="gal" data-name="Galéria"><span><b>Galéria</b><small>fotók a munkáidról</small></span></label>
+            <label class="opt"><input type="checkbox" name="ex" value="price" data-name="Árlista"><span><b>Árlista</b><small>áttekinthető táblázat</small></span></label>
+            <label class="opt"><input type="checkbox" name="ex" value="lang" data-name="Két nyelv"><span><b>Két nyelv</b><small>magyar és angol</small></span></label>
+            <label class="opt"><input type="checkbox" name="ex" value="book" data-name="Online időpontfoglalás"><span><b>Online időpontfoglalás</b><small>szabad időpontok, automatikus visszaigazolás</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="cq">
+          <legend><span>3/4</span>Képek</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="ph" value="0" checked><span><b>Vannak saját képeim</b><small>elküldöm őket</small></span></label>
+            <label class="opt"><input type="radio" name="ph" value="1"><span><b>Segíts a képekkel</b><small>válogatás, szerkesztés</small></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="cq">
+          <legend><span>4/4</span>Havi karbantartás</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="mt" value="4990" checked><span><b>Alap</b><small>4 990 Ft/hó</small></span></label>
+            <label class="opt"><input type="radio" name="mt" value="7990"><span><b>Gondtalan</b><small>7 990 Ft/hó</small></span></label>
+            <label class="opt"><input type="radio" name="mt" value="9990"><span><b>Prémium</b><small>9 990 Ft/hó</small></span></label>
+            <label class="opt"><input type="radio" name="mt" value="0"><span><b>Nem kérek</b><small>átadod, én kezelem</small></span></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="calc-r" aria-label="Becsült ár">
+        <div class="result">
+          <p class="r-k">Becsült ár</p>
+          <div class="big" id="cRange" aria-live="polite">55 000 – 85 000 Ft</div>
+          <p class="once">egyszeri díj</p>
+          <div class="r-line">
+            <span id="cMonth" aria-live="polite">+ Alap karbantartás: 4 990 Ft/hó</span>
+            <span class="free" id="cFree">az első hónap ingyenes</span>
+          </div>
+          <p class="r-note" id="cNote" hidden>A foglalórendszer üzemeltetésének feltételeit az ajánlatban egyeztetjük.</p>
+          <p class="fine">A minta ingyenes és kötelezettség nélküli. A becslés tájékoztató jellegű, a pontos árat a részletek ismeretében adom meg.</p>
+          <button class="btn btn--acc btn--block" type="button" id="cAttach">Ezzel kérek ajánlatot <span class="arr" aria-hidden="true">→</span></button>
+          <p class="attached" id="cAttached" role="status"></p>
+        </div>
+      </aside>
     </div>
   </div>
 </section>
 
 <!-- ================= GYIK ================= -->
 <section class="sec faq" id="kerdesek" aria-labelledby="kerdesek-title">
-  <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Kérdések</span></div>
-    <div class="grid">
-      <div class="faq-head rise">
-        <h2 class="sec-title" id="kerdesek-title">Amit általában kérdezni szoktak.</h2>
-        <p>Ha a te kérdésed nincs itt, írj nyugodtan: <a class="link" href="mailto:info@az-digital.hu">info@az-digital.hu</a></p>
-      </div>
-      <div class="faq-list rise d1">
-        <details class="qa"><summary>Tényleg ingyenes a minta?</summary><div class="ans"><p>Igen. Elkészítem a vállalkozásod weboldalának mintáját, megmutatom, és ha nem tetszik, nem tartozol semmivel. Nincs apró betűs rész.</p></div></details>
-        <details class="qa"><summary>Mennyi idő alatt készül el?</summary><div class="ans"><p>A legtöbb oldal néhány nap alatt elkészül, miután megkaptam a fotókat és az adatokat. Nagyobb, több aloldalas munkánál előre megbeszéljük a határidőt.</p></div></details>
-        <details class="qa"><summary>Mit kell adnom hozzá?</summary><div class="ans"><p>A legfontosabb adatokat (mit csinálsz, árak, nyitvatartás, elérhetőség), a logódat, ha van, és néhány fotót a munkáidról vagy a helyről. A képeket te küldöd. Ha kell, segítek kiválogatni és rendbe tenni őket.</p></div></details>
-        <details class="qa"><summary>Már van weboldalam. Azzal mi lesz?</summary><div class="ans"><p>Átveszem belőle, ami jó, és az új oldal a megszokott címeden jelenik meg a régi helyett. A tartalom átvétele benne van az árban.</p></div></details>
-        <details class="qa"><summary>Kié lesz az oldal és a cím?</summary><div class="ans"><p>A tiéd. A cím (például cegneved.hu) a te nevedre kerül, és ha egyszer felmondod a karbantartást, átadom az oldalt.</p></div></details>
-        <details class="qa"><summary>Muszáj havi díjat fizetnem?</summary><div class="ans"><p>Nem. A karbantartás választható. Ha nem kéred, átadom az oldalt, és te kezeled. Ha kéred, az első hónap ingyenes, utána 30 napos felmondással bármikor lemondhatod.</p></div></details>
-        <details class="qa"><summary>Beszélhetünk telefonon vagy személyesen is?</summary><div class="ans"><p>Persze. Írj egy e-mailt, vagy jelöld be az űrlapon, hogy beszélnél, és egyeztetünk egy mindkettőnknek jó időpontot telefonra vagy személyes találkozóra.</p></div></details>
-        <details class="qa"><summary>Hogyan fizetek, és kapok számlát?</summary><div class="ans"><p>Az elkészült oldal átadásakor számlát adok, amit átutalással fizetsz. Ha így kényelmesebb, két részletben is megoldható. Alanyi adómentes vagyok, ezért áfát nem számolok fel.</p></div></details>
-        <details class="qa"><summary>Írásban is rögzítjük, mit kapok?</summary><div class="ans"><p>Igen. Írásos szerződést kötünk, átadáskor pedig közösen végignézzük az oldalt, és csak utána tekintjük késznek.</p></div></details>
-      </div>
+  <div class="wrap faq-grid">
+    <header class="sec-h faq-head">
+      <p class="idx rise"><span>07</span>Kérdések</p>
+      <h2 class="sec-title rise" id="kerdesek-title">Amit gyakran kérdeznek.</h2>
+      <p class="sec-intro rise d1">Ha a te kérdésed nincs itt, írj nyugodtan: <a class="link" href="mailto:info@az-digital.hu">info@az-digital.hu</a></p>
+    </header>
+    <div class="faq-list rise d1">
+      <details class="qa"><summary>Tényleg ingyenes a minta?</summary><div class="ans"><p>Igen. Elkészítem a vállalkozásod weboldalának mintáját, és megmutatom. Ha nem győz meg, nem tartozol semmivel – a minta kötelezettség nélküli.</p></div></details>
+      <details class="qa"><summary>Mennyi idő alatt készül el?</summary><div class="ans"><p>A legtöbb oldal néhány nap alatt elkészül, miután megkaptam a fotókat és az adatokat. Nagyobb, több aloldalas munkánál vagy foglalórendszernél előre egyeztetjük a határidőt.</p></div></details>
+      <details class="qa"><summary>Mit kell adnom hozzá?</summary><div class="ans"><p>A legfontosabb adatokat (mivel foglalkozol, árak, nyitvatartás, elérhetőség), a logódat, ha van, és néhány fotót a munkáidról vagy a helyről. A képeket te küldöd; ha kell, segítek kiválogatni és rendbe tenni őket.</p></div></details>
+      <details class="qa"><summary>Mi kell egy foglalórendszerhez?</summary><div class="ans"><p>Időpontfoglalásnál a szolgáltatások listája árral és időtartammal, a nyitvatartás, és ha többen dolgoztok, a munkatársak. Szállásnál az apartmanok adatai, az árak, és ha már fogadsz foglalást máshol, a Booking.com- vagy Airbnb-naptár linkje.</p></div></details>
+      <details class="qa"><summary>Már van weboldalam. Azzal mi lesz?</summary><div class="ans"><p>Átveszem belőle, ami jó, és az új oldal a megszokott címeden jelenik meg a régi helyett. A tartalom átvétele benne van az árban.</p></div></details>
+      <details class="qa"><summary>Kié lesz az oldal és a domain?</summary><div class="ans"><p>A tiéd. A domain (például cegneved.hu) a te nevedre kerül, és ha egyszer felmondod a karbantartást, átadom az oldalt.</p></div></details>
+      <details class="qa"><summary>Muszáj havi díjat fizetnem?</summary><div class="ans"><p>Nem, a karbantartás választható. Ha nem kéred, átadom az oldalt, és te kezeled. Ha kéred, az első hónap ingyenes, utána 30 napos felmondással bármikor lemondhatod.</p></div></details>
+      <details class="qa"><summary>Beszélhetünk telefonon vagy személyesen is?</summary><div class="ans"><p>Természetesen. Írj egy e-mailt, vagy jelöld be az űrlapon, hogy szívesen beszélnél, és egyeztetünk egy mindkettőnknek megfelelő időpontot.</p></div></details>
+      <details class="qa"><summary>Hogyan fizetek, és kapok számlát?</summary><div class="ans"><p>Az elkészült oldal átadásakor számlát adok, amelyet átutalással fizetsz. Ha így kényelmesebb, két részletben is megoldható. Alanyi adómentes vagyok, ezért áfát nem számolok fel.</p></div></details>
     </div>
   </div>
 </section>
 
 <!-- ================= KAPCSOLAT ================= -->
 <section class="sec contact" id="kapcsolat" aria-labelledby="kapcsolat-title">
-  <div class="wrap">
-    <div class="sec-head rise"><span class="mono">Kapcsolat</span></div>
-    <div class="grid">
-      <div class="contact-copy">
-        <h2 class="sec-title rise" id="kapcsolat-title">Mesélj a vállalkozásodról.</h2>
-        <p class="lead rise d1">Írd meg, mivel foglalkozol, és van-e már weboldalad. Elkészítem a mintát, és megmutatom. Ha van egy ötleted, vagy csak többet tudnál meg a lehetőségekről, azt is írd meg bátran.</p>
-        <p class="rise d2"><a class="mail-big" href="mailto:info@az-digital.hu">info@az-digital.hu</a><button class="copy-btn" type="button" id="copyMail" data-mail="info@az-digital.hu">másolás</button></p>
-        <p class="talk rise d2"><b>Inkább telefonon beszélnél, vagy személyesen egyeztetnél?</b> Jelezd az üzenetedben, és megbeszéljük, mikor jó neked.</p>
-      </div>
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <p class="idx rise"><span>08</span>Kapcsolat</p>
+      <h2 class="sec-title rise" id="kapcsolat-title">Beszéljünk a vállalkozásodról.</h2>
+      <p class="lead rise d1">Írd meg, mivel foglalkozol, és mire lenne szükséged: új weboldalra, a régi megújítására vagy foglalórendszerre. Elkészítem a mintát, és megmutatom.</p>
+      <div class="mail-row rise d2"><a class="mail-big" href="mailto:info@az-digital.hu">info@az-digital.hu</a><button class="copy-btn" type="button" id="copyMail" data-mail="info@az-digital.hu">másolás</button></div>
+      <p class="talk rise d2"><b>Telefonon vagy személyesen egyeztetnél?</b> Jelezd az üzenetedben vagy az űrlapon, és megbeszéljük, mikor alkalmas.</p>
+    </div>
 
-      <div class="form-wrap rise d1">
-        <form class="form" id="contactForm" novalidate>
+    <div class="form-wrap rise d1">
+      <form class="form" id="contactForm" novalidate>
+        <div class="row2">
           <div class="field" id="fName"><label for="cfName">Neved</label><input id="cfName" name="nev" autocomplete="name" required aria-describedby="cfNameErr"><span class="err" id="cfNameErr"></span></div>
           <div class="field" id="fMail"><label for="cfMail">E-mail címed</label><input id="cfMail" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="cfMailErr"><span class="err" id="cfMailErr"></span></div>
-          <div class="field"><label for="cfBiz">Vállalkozásod neve <small>(nem kötelező)</small></label><input id="cfBiz" name="ceg" autocomplete="organization"></div>
-          <div class="field"><label for="cfMsg">Miben segíthetek? <small>(nem kötelező)</small></label><textarea id="cfMsg" name="uzenet" placeholder="Pl. fodrászatom van, most csak Facebook-oldalunk van, és szeretnénk online foglalást is."></textarea></div>
-          <label class="check"><input type="checkbox" id="cfTalk" name="egyeztetes"> <span>Telefonon vagy személyesen is szívesen egyeztetnék</span></label>
-          <div class="chip" id="cfChip" aria-live="polite"><div><span class="mono">Az árbecslő alapján</span><span id="cfChipText"></span></div><button type="button" id="cfChipX">eltávolítom</button></div>
-          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn btn--signal" type="submit" id="cfSend">Elküldöm <span class="arr" aria-hidden="true">→</span></button>
-          <p class="form-msg" id="cfMsgOut" role="status"></p>
-          <p class="privacy">Az adataidat csak arra használom, hogy válaszoljak neked. Részletek: <a href="/adatvedelem/">adatvédelmi tájékoztató</a>.</p>
-        </form>
-        <div class="sent" id="cfSent" tabindex="-1">
-          <h3>Köszönöm, megkaptam.</h3>
-          <p>Hamarosan válaszolok a megadott e-mail címre. Ha közben eszedbe jut még valami, írj nyugodtan az info@az-digital.hu címre.</p>
         </div>
+        <div class="field"><label for="cfBiz">Vállalkozásod neve <small>(nem kötelező)</small></label><input id="cfBiz" name="ceg" autocomplete="organization"></div>
+        <div class="field"><label for="cfMsg">Miben segíthetek? <small>(nem kötelező)</small></label><textarea id="cfMsg" name="uzenet" placeholder="Pl. fodrászatunk van, eddig csak Facebook-oldalunk volt, és online foglalást is szeretnénk."></textarea></div>
+        <label class="check"><input type="checkbox" id="cfTalk" name="egyeztetes"> <span>Telefonon vagy személyesen is szívesen egyeztetnék</span></label>
+        <div class="chip" id="cfChip" aria-live="polite"><div><span class="chip-k">Az árbecslő alapján</span><span id="cfChipText"></span></div><button type="button" id="cfChipX">eltávolítom</button></div>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--acc btn--lg" type="submit" id="cfSend">Üzenet elküldése <span class="arr" aria-hidden="true">→</span></button>
+        <p class="form-msg" id="cfMsgOut" role="status"></p>
+        <p class="privacy">Az adataidat csak a válaszadáshoz és az ajánlatkészítéshez használom. Részletek: <a href="/adatvedelem/">adatvédelmi tájékoztató</a>.</p>
+      </form>
+      <div class="sent" id="cfSent" tabindex="-1">
+        <h3>Köszönöm, megkaptam.</h3>
+        <p>Hamarosan válaszolok a megadott e-mail címre. Ha közben eszedbe jut még valami, írj az info@az-digital.hu címre.</p>
       </div>
     </div>
   </div>
@@ -537,29 +541,29 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="grid inner">
+    <div class="f-top">
       <div class="f-brand">
         <a class="brand" href="/" aria-label="A-Z Digital – kezdőlap">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#F6F5F1"/><path fill="#12191C" fill-rule="evenodd" d="M9 47 17 17h7l8 30h-6.3l-1.5-5.6h-7.5L15.3 47Zm8.8-11h5L20.3 26Z"/><path d="M33.5 32h6" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/><path d="m38.6 27 5.4 5-5.4 5Z" fill="#FF6A13"/><path fill="#12191C" d="M45 17h13v6l-8.6 18H58v6H45v-6l8.6-18H45Z"/></svg>
-          <span><b>A<span class="dash">-</span>Z</b> Digital</span>
+          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#ECEBE6"/><path fill="#121415" fill-rule="evenodd" d="M9 47 17 17h7l8 30h-6.3l-1.5-5.6h-7.5L15.3 47Zm8.8-11h5L20.3 26Z"/><path d="M33.5 32h6" stroke="#FF6A13" stroke-width="4" stroke-linecap="round"/><path d="m38.6 27 5.4 5-5.4 5Z" fill="#FF6A13"/><path fill="#121415" d="M45 17h13v6l-8.6 18H58v6H45v-6l8.6-18H45Z"/></svg>
+          <span class="brand-tx"><b>A-Z Digital</b><small>weboldalak · rendszerek</small></span>
         </a>
-        <p>Weboldalak vállalkozásoknak, A-tól Z-ig. Antal Zalán egyéni vállalkozó.</p>
+        <p>Egyedi weboldalak és online foglalórendszerek vállalkozásoknak, A-tól Z-ig.</p>
       </div>
-      <div class="f-nav">
-        <h4>Oldal</h4>
-        <ul><li><a href="#munkak">Munkák</a></li><li><a href="#hogyan">Hogyan dolgozom</a></li><li><a href="#arak">Árak</a></li><li><a href="#kerdesek">Kérdések</a></li></ul>
+      <div class="f-col">
+        <h2>Oldal</h2>
+        <ul><li><a href="#szolgaltatasok">Szolgáltatások</a></li><li><a href="#munkak">Munkák</a></li><li><a href="#hogyan">Folyamat</a></li><li><a href="#arak">Árak</a></li><li><a href="#kerdesek">Kérdések</a></li></ul>
       </div>
-      <div class="f-legal">
-        <h4>Kapcsolat</h4>
-        <ul><li><a href="mailto:info@az-digital.hu">info@az-digital.hu</a></li><li><a href="/impresszum/">Impresszum</a></li><li><a href="/adatvedelem/">Adatvédelem</a></li></ul>
+      <div class="f-col">
+        <h2>Kapcsolat</h2>
+        <ul><li><a href="mailto:info@az-digital.hu">info@az-digital.hu</a></li><li><a href="#kapcsolat">Ajánlatkérés</a></li><li><a href="/impresszum/">Impresszum</a></li><li><a href="/adatvedelem/">Adatvédelem</a></li></ul>
       </div>
     </div>
-    <div class="f-bottom"><span>© <span id="yr">2026</span> A-Z Digital – Antal Zalán e.v.</span><a href="#top">Vissza az oldal tetejére ↑</a></div>
+    <div class="f-bottom"><span>© <span id="yr">2026</span> A-Z Digital – Antal Zalán e.v.</span><a href="#top">Vissza az oldal tetejére <span aria-hidden="true">↑</span></a></div>
   </div>
 </footer>
 
-<div class="dock" id="dock"><a class="btn btn--signal" href="#kapcsolat">Kérem az ingyenes mintát <span class="arr" aria-hidden="true">→</span></a></div>
+<div class="dock" id="dock"><a class="btn btn--acc btn--block" href="#kapcsolat">Ingyenes mintát kérek <span class="arr" aria-hidden="true">→</span></a></div>
 
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 </body>
 </html>

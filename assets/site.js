@@ -67,11 +67,12 @@
     var map = {}; navLinks.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
     var spy = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
-        var a = map[e.target.id]; if (!a) return;
-        if (e.isIntersecting) { navLinks.forEach(function (x) { x.removeAttribute('aria-current'); }); a.setAttribute('aria-current', 'true'); }
+        if (!e.isIntersecting) return;
+        navLinks.forEach(function (x) { x.removeAttribute('aria-current'); });
+        var a = map[e.target.id]; if (a) a.setAttribute('aria-current', 'true');
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(map).forEach(function (id) { var s = doc.getElementById(id); if (s) spy.observe(s); });
+    $$('main > section').forEach(function (s) { spy.observe(s); });
   }
 
   /* ---------- árbecslő (az árak forrása: ARAK.txt – a logika változatlan) ---------- */
@@ -93,6 +94,7 @@
       calcRange = fmt(lo) + ' – ' + fmt(hi) + ' Ft';
       $('#cRange').innerHTML = '<span>' + fmt(lo) + ' –</span> <span>' + fmt(hi) + ' Ft</span>';
       var m = val('mt'), ml = $('#cMonth'), fr = $('#cFree');
+      var cn = $('#cNote'); if (cn) cn.hidden = !$('input[name=ex][value=book]:checked', calc);
       if (m === '0') { ml.textContent = 'Havi karbantartás nélkül'; fr.hidden = true; }
       else { ml.textContent = '+ ' + PKG[m] + ' karbantartás: ' + fmt(+m) + ' Ft/hó'; fr.hidden = false; }
       calcSummary = PG_TXT[val('pg')] + (picked.length ? ', ' + picked.join(', ').toLowerCase() : '') +

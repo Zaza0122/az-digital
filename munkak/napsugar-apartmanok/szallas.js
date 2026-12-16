@@ -106,7 +106,7 @@
       'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z',
       'DTSTART;VALUE=DATE:' + s.checkin.replace(/-/g, ''), 'DTEND;VALUE=DATE:' + s.checkout.replace(/-/g, ''),
       'SUMMARY:' + cfg.business.name + (u ? ' – ' + u.name : ''), 'LOCATION:' + cfg.business.address,
-      'DESCRIPTION:Bejelentkezés ' + cfg.checkinTime + '-tól\\, kijelentkezés ' + cfg.checkoutTime + '-ig. Telefon: ' + cfg.business.phone + '. Foglalási kód: ' + s.code,
+      'DESCRIPTION:Bejelentkezés ' + cfg.checkinTime + '-tól\\, kijelentkezés ' + cfg.checkoutTime + '-ig. ' + (cfg.business.phone ? 'Telefon: ' + cfg.business.phone : cfg.business.email ? 'E-mail: ' + cfg.business.email : '') + '. Foglalási kód: ' + s.code,
       'END:VEVENT', 'END:VCALENDAR'];
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(L.join('\r\n'));
   }
@@ -155,7 +155,7 @@
         if (!s) throw new Error('Nem található foglalás ezzel a kóddal.');
         if (s.status === 'cancelled') throw new Error('Ez a foglalás már le van mondva.');
         var at = pd(s.checkin), t = cfg.checkinTime.split(':'); at.setHours(+t[0], +t[1]);
-        if ((at - new Date()) / 36e5 < cfg.cancelHours) throw new Error('Az érkezésig már kevesebb mint ' + cfg.cancelHours + ' óra van, ezért csak telefonon mondható le: ' + cfg.business.phone);
+        if ((at - new Date()) / 36e5 < cfg.cancelHours) throw new Error('Az érkezésig már kevesebb mint ' + cfg.cancelHours + ' óra van, ezért online már nem mondható le. ' + (cfg.business.phone ? 'Kérjük, jelezze telefonon: ' + cfg.business.phone : cfg.business.email ? 'Kérjük, jelezze e-mailben: ' + cfg.business.email : 'Kérjük, jelezze közvetlenül a szállásnak.'));
         s.status = 'cancelled'; s.cancelledBy = 'vendég'; write(K_ST, all); bump(); return { ok: true };
       });
     },

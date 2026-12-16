@@ -63,7 +63,7 @@ main{max-width:var(--w);margin:0 auto;padding:8px 22px 150px}
 .f textarea{min-height:88px;resize:vertical}
 .f .hint{font-size:13px;color:var(--muted);margin-top:5px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--ink-2);cursor:pointer}
+.consent,.f .consent{display:flex;gap:12px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--ink-2);cursor:pointer;margin:0}
 .consent input{width:20px;height:20px;margin-top:1px;accent-color:var(--brand);flex:none}
 .err{color:var(--bad);font-size:14px;font-weight:600;min-height:20px}
 .err:empty{min-height:0}
@@ -192,7 +192,7 @@ body.embed{background:transparent}
 </style>
 </head>
 <body>
-<div class="demo" id="demoBar">Bemutató mód – a foglalások csak ebben a böngészőben tárolódnak. <a href="recepcio.html">Recepció →</a></div>
+<div class="demo" id="demoBar">Bemutatóprojekt, működő foglalórendszerrel. Próbáld ki, de valódi adatot ne adj meg – a próbafoglalások naponta törlődnek. <a href="/#munkak">Vissza a munkákhoz</a></div>
 
 <header class="head">
   <div class="logo" id="logo">N</div>
@@ -211,8 +211,8 @@ body.embed{background:transparent}
 <div class="ft"><a href="#" id="manageLink2">Foglalásom lemondása</a> · Foglalási rendszer: A-Z Digital</div>
 <footer><a href="#" id="manageLink">Foglalásom lemondása</a> · Foglalási rendszer: <a href="https://az-digital.hu" target="_blank" rel="noopener">A-Z Digital</a></footer>
 
-<script>window.AZS_REMOTE={api:'https://az-foglalo.weathered-poetry-baaf.workers.dev/api/szallas-bemutato',slug:'szallas-bemutato',admin:false,demoBar:'Bemutatóprojekt: kitalált vállalkozás, de működő foglalórendszer. Nyugodtan próbáld ki – az adatok naponta visszaállnak. <a href="/#munkak">Vissza a munkákhoz</a>'};</script>
-<script src="/munkak/napsugar-apartmanok/szallas.js?v=2612161834"></script>
+<script>window.AZS_REMOTE={api:'https://az-foglalo.weathered-poetry-baaf.workers.dev/api/szallas-bemutato',slug:'szallas-bemutato',admin:false,demoBar:'Bemutatóprojekt, működő foglalórendszerrel. Próbáld ki, de valódi adatot ne adj meg – a próbafoglalások naponta törlődnek. <a href="/#munkak">Vissza a munkákhoz</a>'};</script>
+<script src="/munkak/napsugar-apartmanok/szallas.js?v=2612162002"></script>
 <script>
 (function(){
   var S=AZS, U=S.util, cfg, stays=[], view=document.getElementById('view'), R=window.AZS_REMOTE, slug=R?R.slug:'';
@@ -221,6 +221,7 @@ body.embed{background:transparent}
   function tint(hex,k){ var n=parseInt(hex.slice(1),16); return 'rgb('+[n>>16,n>>8&255,n&255].map(function(c){return Math.round(c+(255-c)*k);}).join(',')+')'; }
   function refresh(){ return S.store.listStays().then(function(l){ stays=l; }); }
   if(R) $('demoBar').style.display='none';
+  else $('demoBar').innerHTML='Bemutató mód – a foglalások csak ebben a böngészőben tárolódnak. Kérjük, valódi adatot ne adjon meg. <a href="recepcio.html">Recepció →</a>';
   // beágyazás: ?embed=1&ci=2026-12-01&co=2026-12-04&g=2&u=u1
   var Q=new URLSearchParams(location.search), EMB=Q.get('embed')==='1';
   if(EMB){ document.body.classList.add('embed');
@@ -230,7 +231,7 @@ body.embed{background:transparent}
 
   Promise.all([S.store.getConfig(), S.store.listStays()]).then(function(r){
     cfg=r[0]; stays=r[1];
-    if(R && cfg.demo){ $('demoBar').innerHTML=R.demoBar||'Bemutató szállás – nyugodtan próbálja ki, az adatok minden éjjel visszaállnak. <a href="'+(R.rec||('/szallas/'+slug+'/recepcio'))+'">Recepció →</a>'; $('demoBar').style.display=''; }
+    if(R && cfg.demo){ $('demoBar').innerHTML=R.demoBar||'Bemutató szállás – nyugodtan próbálja ki, de valódi személyes adatot ne adjon meg. Az adatok minden éjjel visszaállnak. <a href="'+(R.rec||('/szallas/'+slug+'/recepcio'))+'">Recepció →</a>'; $('demoBar').style.display=''; }
     document.documentElement.style.setProperty('--brand',cfg.brand);
     document.documentElement.style.setProperty('--brand-l',tint(cfg.brand,.86));
     $('bizName').textContent=cfg.business.name; $('bizAddr').textContent=cfg.business.address; $('logo').textContent=cfg.business.name.charAt(0);
@@ -335,6 +336,7 @@ body.embed{background:transparent}
       '<div><dt>Érkezés</dt><dd>'+U.longDate(st.ci)+', '+cfg.checkinTime+'-tól</dd></div><div><dt>Távozás</dt><dd>'+U.longDate(st.co)+', '+cfg.checkoutTime+'-ig</dd></div>'+
       '<div><dt>Vendégek</dt><dd>'+st.guests+' fő</dd></div><div><dt>Szállás, '+q.nights+' éjszaka</dt><dd>'+U.money(q.subtotal)+'</dd></div>'+
       (q.cleaning?'<div><dt>Takarítási díj</dt><dd>'+U.money(q.cleaning)+'</dd></div>':'')+'<div class="tot"><dt>Összesen</dt><dd>'+U.money(q.total)+'</dd></div></dl>'+
+      ((!R||cfg.demo)?'<div class="note" style="margin:14px 0 0">Ez egy bemutató: kérjük, ne valódi nevet, e-mail címet vagy telefonszámot adjon meg.</div>':'')+
       '<form class="f" id="frm" novalidate><div><label for="n">Teljes név</label><input id="n" autocomplete="name"></div>'+
       '<div class="two"><div><label for="e">E-mail cím</label><input id="e" type="email" autocomplete="email" placeholder="pl. nev@gmail.com"></div><div><label for="p">Telefonszám <span class="opt">(nem kötelező)</span></label><input id="p" type="tel" autocomplete="tel" placeholder="06 30 123 4567"></div></div>'+
       '<div><label for="no">Megjegyzés <span class="opt">(nem kötelező)</span></label><textarea id="no" placeholder="Pl. várható érkezési idő, gyerekágy, kisállat…"></textarea></div>'+

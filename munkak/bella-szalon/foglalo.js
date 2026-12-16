@@ -165,7 +165,7 @@
         if (!bk) throw new Error('Nem található foglalás ezzel a kóddal.');
         if (bk.status === 'cancelled') throw new Error('Ez a foglalás már le van mondva.');
         var startAt = pd(bk.date); startAt.setMinutes(tm(bk.start));
-        if ((startAt - new Date()) / 36e5 < cfg.cancelHours) throw new Error('Az időpont ' + cfg.cancelHours + ' órán belül van, ezért már csak telefonon mondható le: ' + cfg.business.phone);
+        if ((startAt - new Date()) / 36e5 < cfg.cancelHours) throw new Error('Az időpont ' + cfg.cancelHours + ' órán belül van, ezért online már nem mondható le. ' + (cfg.business.phone ? 'Kérjük, jelezze telefonon: ' + cfg.business.phone : cfg.business.email ? 'Kérjük, jelezze e-mailben: ' + cfg.business.email : 'Kérjük, jelezze közvetlenül a szalonnak.'));
         bk.status = 'cancelled'; bk.cancelledBy = 'vendég'; write(KEY_BK, all);
         return bk;
       });
@@ -237,7 +237,7 @@
       'UID:' + bk.id + '@az-foglalo', 'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z',
       'DTSTART;TZID=Europe/Budapest:' + stamp(bk.date, bk.start), 'DTEND;TZID=Europe/Budapest:' + stamp(bk.date, bk.end),
       'SUMMARY:' + svc.name + ' – ' + cfg.business.name, 'LOCATION:' + cfg.business.address,
-      'DESCRIPTION:Telefon: ' + cfg.business.phone, 'END:VEVENT', 'END:VCALENDAR'];
+      'DESCRIPTION:' + (cfg.business.phone ? 'Telefon: ' + cfg.business.phone : cfg.business.email ? 'E-mail: ' + cfg.business.email : cfg.business.name), 'END:VEVENT', 'END:VCALENDAR'];
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
   }
 
